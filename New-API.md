@@ -29,4 +29,7 @@ hm_row_colors(x, color, label = NULL, title = NULL)
 # Customize x/y-axis formatting
 hm_xaxis(x, size = 80, font_size = 12)
 hm_yaxis(x, size = 120, font_size = 12)
+
+# Add legend
+hm_legend(x, legend = TRUE, row_legend = TRUE, col_legend = TRUE)
 ```
